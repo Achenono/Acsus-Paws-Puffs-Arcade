@@ -1,0 +1,10 @@
+{
+  "display_name": "毛球点心铺 · 游廊游戏包",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "author": "Achenono",
+  "version": "1.0.0",
+  "homePage": "https://github.com/Achenono/Acsus-Paws-Puffs-Arcade",
+  "auto_update": false
+}
